@@ -7,7 +7,7 @@
 Open Windows PowerShell, copy the command below, paste it and press Enter.
 
 ```powershell
-irm 'https://raw.githubusercontent.com/sudoriazhussain/IT-Solution-Nightmare-v1.0/main/Launch-IT-Solution-Nightmare.ps1' | iex
+irm 'https://raw.githubusercontent.com/sudoriazhussain/IT-Solution-Nightmare-v2.0/main/Launch-IT-Solution-Nightmare.ps1' | iex
 ```
 
 ### How it works
