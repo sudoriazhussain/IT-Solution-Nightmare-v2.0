@@ -2,7 +2,8 @@
   <img src="./Banner.jpeg" alt="IT-Solution-Nightmare-v2.0 PowerShell Banner" width="100%" style="max-width: 850px; border-radius: 8px;" />
   <br />
 </div>
-## 🚀 Run IT Solution Nightmare Version 2.0 🚀
+
+##Run IT Solution Nightmare Version 2.0 🚀
 
 **One-command Windows troubleshooting and repair tool.**
 
