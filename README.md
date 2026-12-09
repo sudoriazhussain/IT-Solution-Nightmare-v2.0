@@ -3,7 +3,7 @@
   <br />
 </div>
 
-##Run IT Solution Nightmare Version 2.0 🚀
+### Run IT Solution Nightmare Version 2.0 🚀
 
 **One-command Windows troubleshooting and repair tool.**
 
